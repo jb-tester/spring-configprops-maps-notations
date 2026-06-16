@@ -9,7 +9,8 @@ my:
       string-map:
         "key0": key0 value
         'key1': key1 value
-        ## the key is `[key2]` here:
+        ## error is shown: https://youtrack.jetbrains.com/issue/IDEA-390607
+        ## (the key is `[key2]` here)
         [key2]: key2 value
         '[key3]': key3 value
         "[key4]": key4 value
