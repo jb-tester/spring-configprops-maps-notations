@@ -1,0 +1,18 @@
+###
+GET http://localhost:8080/mapOfStrings
+
+###
+GET http://localhost:8080/mapOfEnums
+
+###
+GET http://localhost:8080/mapOfMediatype
+
+###
+GET http://localhost:8080/mapOfPojoStrings
+
+###
+GET http://localhost:8080/mapOfPojoMaps
+
+
+
+###
