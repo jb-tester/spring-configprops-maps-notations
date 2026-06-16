@@ -7,10 +7,10 @@ my:
       [OK!]: qqq
     inner:
       string-map:
-        "key0": aaa
-        'key1': bbb
+        "key0": key0 value
+        'key1': key1 value
         ## the key is `[key2]` here:
-        [key2]: ccc
-        '[key3]': ddd
-        "[key4]": eee
-        key5: fff
+        [key2]: key2 value
+        '[key3]': key3 value
+        "[key4]": key4 value
+        key5: key5 value
